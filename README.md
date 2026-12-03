@@ -7,7 +7,7 @@ Applied Data Science student at Universidad Complutense de Madrid, focused on ma
 ## Selected projects
 | Project | What it is | Stack |
 |---|---|---|
-| [escudo-madrid-incendios](https://github.com/Lorenadata/escudo-madrid-incendios) · [demo](https://lorenadata-escudo-madrid.hf.space) | Open platform for preventive wildfire planning in Madrid municipalities, built on regional open data, with a CP-SAT budget optimizer (DATAMAD 2026 entry) | Python · FastAPI · PostGIS · OR-Tools · Next.js |
+| [escudo-madrid-incendios](https://github.com/Lorenadata/escudo-madrid-incendios) · [demo](https://lorenadata-escudo-madrid.hf.space) | Open platform for preventive wildfire planning in Madrid municipalities, built on regional open data, with a CP-SAT budget optimizer (**1st Prize, DATAMAD 2026**, the Comunidad de Madrid open data hackathon) | Python · FastAPI · PostGIS · OR-Tools · Next.js |
 | [customer-retention-intelligence](https://github.com/Lorenadata/customer-retention-intelligence) | Telecom churn prediction on 7,043 customers: Lasso vs Random Forest vs XGBoost with cross-validation, and a decision threshold chosen for retention | Python · scikit-learn · XGBoost · pandas |
 | [ncr-ride-sharing-eda](https://github.com/Lorenadata/ncr-ride-sharing-eda) | Cancellation prediction on ~150k ride-sharing records: cleaning, outlier detection (IQR + LOF) and XGBoost | R · tidyverse · XGBoost · Quarto |
 | [RaceTrack](https://github.com/Lorenadata/racetrack) | Full-stack platform for popular races and charity walks, piloted with a real charity march | FastAPI · PostgreSQL/PostGIS · React |
