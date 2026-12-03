@@ -14,4 +14,6 @@ Applied Data Science student at Universidad Complutense de Madrid, focused on ma
 | [fiscalis-db](https://github.com/Lorenadata/fiscalis-db) | Relational database for a tax-management SaaS MVP | SQL · MySQL |
 | [ECV-rental-market](https://github.com/Lorenadata/ECV-rental-market) | Income inequality and rental market with INE microdata (survey-weighted) | R · Quarto |
 
+Open to data science and ML/AI roles across Spain or remote.
+
 Portfolio: https://www.lorenamarcos.dev · [LinkedIn](https://www.linkedin.com/in/lorena-marcos-6516272b5)
